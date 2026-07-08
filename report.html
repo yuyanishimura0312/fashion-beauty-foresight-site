@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>服飾と美の纏い方 — 3つの地平で読む未来洞察レポート</title>
+<link rel="icon" href="https://esse-sense.com/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700;900&family=Noto+Serif+JP:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#FFFFFF; --paper:#FFFFFF; --surface:#FAFAF7; --surface-warm:#F7F4EE;
+  --ink:#0E0E0E; --ink-soft:#3A3A3A; --ink-mute:#6E6E6E; --ink-faint:#9A9A9A;
+  --rule:#DEDEDE; --rule-light:#ECECEC;
+  --accent:#CC1400; --accent-deep:#9A0F00; --accent-soft:#E84030; --accent-mute:#F8E5E2;
+  --font:"Noto Sans JP","Hiragino Sans",-apple-system,sans-serif;
+  --serif:"Noto Serif JP",serif;
+}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+html{scroll-behavior:smooth;}
+body{background:var(--bg);color:var(--ink);font-family:var(--font);line-height:1.92;
+  font-weight:400;letter-spacing:.02em;font-feature-settings:"palt","kern";-webkit-font-smoothing:antialiased;}
+.wrap{max-width:860px;margin:0 auto;padding:0 30px;}
+
+/* masthead */
+.masthead{border-top:5px solid var(--accent);padding:30px 0 20px;margin-bottom:8px;}
+.mh-row{display:flex;justify-content:space-between;align-items:baseline;}
+.wordmark{font-family:var(--serif);font-weight:700;font-size:19px;letter-spacing:.02em;}
+.mh-meta{font-size:11px;color:var(--ink-mute);letter-spacing:.14em;text-transform:uppercase;}
+.doc-tag{display:inline-block;background:var(--accent);color:#fff;font-size:10.5px;font-weight:700;
+  letter-spacing:.16em;padding:3px 10px;margin-top:14px;}
+
+/* cover */
+.cover{padding:34px 0 40px;border-bottom:1px solid var(--rule);margin-bottom:44px;}
+.eyebrow{font-size:12px;letter-spacing:.22em;color:var(--accent);font-weight:700;text-transform:uppercase;margin-bottom:18px;}
+h1.title{font-size:35px;line-height:1.32;font-weight:900;letter-spacing:.01em;margin-bottom:14px;}
+.subtitle{font-size:16px;color:var(--ink-soft);font-weight:500;line-height:1.7;margin-bottom:26px;}
+.cover-meta{display:flex;gap:32px;flex-wrap:wrap;font-size:12px;color:var(--ink-mute);
+  border-top:1px solid var(--rule-light);padding-top:16px;}
+.cover-meta b{color:var(--ink);font-weight:700;}
+
+/* chapters */
+section.ch{margin-bottom:52px;}
+.ch-num{font-size:12px;letter-spacing:.18em;color:var(--accent);font-weight:700;margin-bottom:8px;}
+h2{font-size:23px;font-weight:900;line-height:1.42;letter-spacing:.01em;margin-bottom:8px;
+  padding-bottom:14px;border-bottom:2px solid var(--ink);}
+h2 .sw{display:block;font-size:13.5px;font-weight:500;color:var(--accent);margin-top:9px;line-height:1.6;letter-spacing:.02em;}
+h3{font-size:17px;font-weight:700;margin:30px 0 10px;line-height:1.5;}
+h3 .an{color:var(--accent);}
+p{font-size:14.5px;line-height:1.95;margin-bottom:16px;}
+section.ch p+p{text-indent:1em;}
+strong{font-weight:700;color:var(--accent-deep);}
+.lead{background:var(--accent-mute);border-left:3px solid var(--accent);padding:18px 22px;
+  margin-bottom:24px;font-size:14.5px;line-height:1.9;font-weight:500;color:var(--ink);}
+.lead strong{color:var(--accent-deep);}
+
+/* governing thought box */
+.gt{background:var(--ink);color:#fff;padding:26px 28px;margin:24px 0;border-radius:2px;}
+.gt .k{font-size:10.5px;letter-spacing:.18em;color:var(--accent-soft);font-weight:700;text-transform:uppercase;margin-bottom:12px;}
+.gt p{font-size:16px;line-height:1.85;margin:0;font-weight:500;}
+.gt p strong{color:#fff;text-decoration:underline;text-decoration-color:var(--accent-soft);text-underline-offset:4px;}
+
+/* tables */
+table{width:100%;border-collapse:collapse;margin:20px 0;font-size:12.5px;}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--rule);vertical-align:top;line-height:1.62;}
+th{font-weight:700;border-bottom:2px solid var(--accent);background:var(--surface);font-size:12px;letter-spacing:.02em;}
+td.n{font-variant-numeric:tabular-nums;white-space:nowrap;}
+td.h{font-weight:700;color:var(--accent-deep);white-space:nowrap;}
+tbody tr:hover{background:var(--surface);}
+caption{caption-side:bottom;font-size:11px;color:var(--ink-mute);text-align:left;padding-top:6px;line-height:1.5;}
+
+/* issue tree */
+.tree{border:1px solid var(--rule);border-radius:3px;padding:6px 0;margin:20px 0;background:var(--surface);}
+.tree .q0{font-weight:700;padding:12px 20px;font-size:14px;border-bottom:1px solid var(--rule);}
+.tree .q1{padding:9px 20px 9px 34px;font-size:13px;position:relative;}
+.tree .q1::before{content:"";position:absolute;left:20px;top:16px;width:8px;height:1px;background:var(--accent);}
+.tree .q1 b{color:var(--accent-deep);}
+
+/* recommendation cards */
+.rec{border:1px solid var(--rule);border-top:3px solid var(--accent);border-radius:2px;padding:18px 20px;margin:16px 0;}
+.rec h4{font-size:15px;font-weight:700;margin-bottom:6px;}
+.rec .own{font-size:11.5px;color:var(--ink-mute);margin-bottom:10px;}
+.rec .own b{color:var(--accent-deep);}
+.rec ul{margin:0;padding:0;list-style:none;}
+.rec li{position:relative;padding-left:78px;margin-bottom:7px;font-size:13px;line-height:1.6;}
+.rec li .ph{position:absolute;left:0;top:0;font-size:10.5px;font-weight:700;color:var(--accent);letter-spacing:.05em;}
+
+ul.clean{margin:12px 0 18px;padding:0;list-style:none;}
+ul.clean li{position:relative;padding-left:20px;margin-bottom:10px;font-size:14px;line-height:1.8;}
+ul.clean li::before{content:"—";position:absolute;left:0;color:var(--accent);font-weight:700;}
+
+.callout{border:1px dashed var(--accent);background:var(--accent-mute);padding:16px 20px;margin:22px 0;border-radius:2px;font-size:13.5px;line-height:1.8;}
+.callout .k{font-size:10.5px;letter-spacing:.16em;color:var(--accent-deep);font-weight:700;text-transform:uppercase;display:block;margin-bottom:8px;}
+
+.src{font-size:11px;color:var(--ink-mute);border-top:1px solid var(--rule-light);margin-top:8px;padding-top:6px;line-height:1.5;}
+.appendix table{font-size:11.5px;}
+.appendix td{padding:7px 10px;}
+footer{border-top:2px solid var(--accent);margin-top:40px;padding:22px 0 60px;font-size:11px;color:var(--ink-mute);line-height:1.8;}
+footer b{color:var(--ink);}
+
+@page{size:A4;margin:16mm 14mm;}
+@media print{
+  .wrap{max-width:100%;padding:0;} body{font-size:10.5pt;}
+  section.ch{page-break-inside:auto;} h2{page-break-after:avoid;} .rec,.gt,table,.lead,.callout{page-break-inside:avoid;}
+}
+@media(max-width:640px){h1.title{font-size:27px;}.cover-meta{gap:16px;}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<div class="masthead">
+  <div class="mh-row">
+    <div class="wordmark">ミラツク</div>
+    <div class="mh-meta">Foresight Report · 2026-07-08</div>
+  </div>
+  <span class="doc-tag">FORESIGHT REPORT — 未来洞察レポート</span>
+</div>
+
+<div class="cover">
+  <div class="eyebrow">服飾と美の未来洞察</div>
+  <h1 class="title">服飾と美の纏い方<br>3つの地平で読む、美の様式の転換</h1>
+  <p class="subtitle">これはフォーサイト（未来洞察）レポートである。兆し・メガトレンド・シナリオ・因果階層・歴史の韻を重ね、服飾と美の「支配的様式」がどこへ転換するかを、Three Horizons（H1 現行／H2 移行／H3 新パラダイム）の時間軸で読み解き、経営判断への含意へ翻訳する。</p>
+  <div class="cover-meta">
+    <div><b>視座</b> フォーサイト（Three Horizons × 兆し × シナリオ × CLA）</div>
+    <div><b>問い</b> どの美の様式が次の支配的設計になるか、いつ、なぜか</div>
+    <div><b>作成</b> ミラツク</div>
+  </div>
+</div>
+
+<!-- 0 エグゼクティブサマリー -->
+<section class="ch">
+  <div class="ch-num">00 — 洞察の要点 · KEY INSIGHTS</div>
+  <h2>洞察の要点</h2>
+  <div class="gt">
+    <div class="k">中核洞察 — Core foresight</div>
+    <p>服飾と美の「支配的様式」は、いま<strong>「安く・速く・大量に纏う」から「倫理と来歴を織り込んで纏う」へ転換しつつある</strong>。この転換は、現行地平（H1）の労働紛争、移行地平（H2）の合成繊維革新と垂直統合、新パラダイム地平（H3）の「美的選別」という3つの兆しが同じ方向を指すことで確度を増す。経営判断として効くのは、素材・製造ではなく、<strong>移りゆく利潤プール（体験）と、次の様式に制度的正当性を与える設計層</strong>を先に押さえることである。</p>
+  </div>
+  <p>この洞察は、以下の4つの実データに支えられている。</p>
+  <ul class="clean">
+    <li><strong>利潤は製造から離れた。</strong>日本の繊維製品業の営業利益率は中央値わずか<strong>4.77%</strong>（n=1,835社）。一方ファーストリテイリングはFY2025に<strong>16.2%</strong>（売上3兆4,005億円・営業利益5,511億円）を出す。差はSPA型の垂直統合とブランド＝<strong>「様式を纏わせる体験」への支配</strong>から生まれている。</li>
+    <li><strong>争点は素材でなく正当性に移った。</strong>EUはウルトラ・ファストファッションの広告禁止へ動き、上位10%の消費者の環境負荷が名指しされ、循環経済はEllen MacArthur Foundationが<strong>5,000億ドル</strong>規模の機会と試算する。「安く・速く・大量」の様式は制度的正当性を失いつつある。</li>
+    <li><strong>日本には追い風と空白が同時にある。</strong>内閣府は<strong>ビューティー10兆円市場</strong>を国策に掲げる一方、勝敗を決める研究者供給（ユーザー研究・HCI／規制・制度設計／需要設計）が国際的に薄い。追い風はあるが担い手が足りない。</li>
+    <li><strong>歴史が勝ち筋を教える。</strong>綿紡績業は「汎用技術を収益に変える新しい組織形態の発明」で、合成染料産業は「企業内R&Dの制度化」で覇権を握った。勝者は素材でなく<strong>組織と制度を設計した者</strong>だった。</li>
+  </ul>
+  <p><strong>未来への構えの骨子。</strong>(1) いま（H1）は移りゆく利潤プール＝体験を捉えるパイロットを立て検証する。(2) 移行期（H2）は循環・トレーサビリティを次の様式の正当性へ先行内製する。(3) 新パラダイム（H3）に向け、薄い担い手（体験・規制・需要の設計層）を先に囲い込む。時間地平ごとに構えを変えるのが、フォーサイトを判断に変える要諦である。</p>
+</section>
+
+<!-- Three Horizons framework -->
+<section class="ch">
+  <div class="ch-num">FRAMEWORK — THREE HORIZONS · 3つの地平</div>
+  <h2>H1・H2・H3 ── 服飾と美を3つの地平で読む
+    <span class="sw">So-What：いま何を守り(H1)、何を実験し(H2)、何に賭けるか(H3)は、地平ごとに異なる。単一の未来でなく、時間軸で構えを分けて判断する。</span></h2>
+  <p>本レポートの背骨は、フォーサイトの標準枠組み <strong>Three Horizons</strong>（Sharpe &amp; Hodgson 2008）である。現行の支配的様式（H1）、移行の実験場（H2）、新しいパラダイムの芽（H3）を1枚の時間軸に重ね、FICEが検出した兆しを各地平に配置する。3つの兆しが同じ方向を指すとき、支配的設計の転換は確度を増す。</p>
+  <svg viewBox="0 0 680 320" width="100%" style="margin:12px 0" role="img" aria-label="Three Horizons 3つの地平の図">
+    <!-- axes -->
+    <line x1="58" y1="30" x2="58" y2="258" stroke="#DEDEDE" stroke-width="1"/>
+    <line x1="58" y1="258" x2="650" y2="258" stroke="#0E0E0E" stroke-width="1.5"/>
+    <text x="52" y="42" text-anchor="end" font-family="Noto Sans JP,sans-serif" font-size="11" fill="#6E6E6E">様式の</text>
+    <text x="52" y="56" text-anchor="end" font-family="Noto Sans JP,sans-serif" font-size="11" fill="#6E6E6E">支配度</text>
+    <text x="650" y="278" text-anchor="end" font-family="Noto Sans JP,sans-serif" font-size="11" fill="#6E6E6E">時間 →</text>
+    <!-- H1 declining -->
+    <path d="M58,66 C 240,86 430,200 650,224" fill="none" stroke="#9A9A9A" stroke-width="2.4"/>
+    <!-- H2 transitional bump (dashed) -->
+    <path d="M58,222 C 230,116 470,116 650,214" fill="none" stroke="#E06050" stroke-width="2.4" stroke-dasharray="7 5"/>
+    <!-- H3 rising S-curve (accent) -->
+    <path d="M58,236 C 320,232 430,96 650,52" fill="none" stroke="#CC1400" stroke-width="3"/>
+    <!-- horizon labels -->
+    <g font-family="Noto Sans JP,sans-serif" font-size="12.5" font-weight="700">
+      <text x="120" y="58" fill="#6E6E6E">H1｜現行の様式</text>
+      <text x="300" y="108" fill="#B01200">H2｜移行の実験場</text>
+      <text x="470" y="70" fill="#CC1400">H3｜新パラダイムの芽</text>
+    </g>
+    <!-- time markers -->
+    <g font-family="Noto Sans JP,sans-serif" font-size="11" fill="#3A3A3A">
+      <text x="110" y="276" text-anchor="middle">現在（〜数年）</text>
+      <text x="350" y="276" text-anchor="middle">移行（数年〜）</text>
+      <text x="580" y="276" text-anchor="middle">その先</text>
+    </g>
+    <!-- signal chips on curves -->
+    <g font-family="Noto Sans JP,sans-serif" font-size="10.5">
+      <rect x="86" y="228" width="150" height="19" rx="2" fill="#F2F2F0" stroke="#DEDEDE"/>
+      <text x="92" y="241" fill="#3A3A3A">兆し：労働紛争（H1・高）</text>
+      <rect x="300" y="128" width="168" height="19" rx="2" fill="#FBE9E6" stroke="#E8B8B0"/>
+      <text x="306" y="141" fill="#9A0F00">兆し：合成繊維の革新（H2・高）</text>
+      <rect x="474" y="92" width="150" height="19" rx="2" fill="#F8E5E2" stroke="#CC1400"/>
+      <text x="480" y="105" fill="#CC1400">兆し：美的選別（H3・中）</text>
+    </g>
+    <text x="58" y="306" font-family="Noto Sans JP,sans-serif" font-size="11" fill="#6E6E6E">FIG. 図表A — Three Horizons。H1の支配的様式が衰退し、H2の実験を経て、H3の新しい様式（倫理と来歴を織り込んだ美）が立ち上がる。兆しはsignal.db実測。</text>
+  </svg>
+  <table>
+    <caption>図表B — 3つの地平と服飾・美の対応。各地平で「何を守り／実験し／賭けるか」が変わる。</caption>
+    <thead><tr><th style="width:16%">地平</th><th style="width:14%">時間</th><th>服飾と美では何か</th><th style="width:24%">FICE検出の兆し</th></tr></thead>
+    <tbody>
+      <tr><td class="h">H1 現行</td><td>〜数年</td><td>「安く・速く・大量」の様式。製造は営業利益率中央値4.77%のコモディティ。守りながら利潤を回収する地平。</td><td>テキスタイル産業の<strong>労働紛争</strong>（萌芽トレンド・高）</td></tr>
+      <tr><td class="h">H2 移行</td><td>数年〜</td><td>合成繊維の革新・垂直統合体験（SPA 16.2%）・EU規制の制度化。様式が揺らぐ実験場。ここで賭け方を試す。</td><td><strong>人工合成繊維</strong>による産業革新（萌芽トレンド・高）</td></tr>
+      <tr><td class="h">H3 新パラダイム</td><td>その先</td><td>倫理と来歴を織り込んだ「美的選別」。次の支配的様式の芽。ここに向けて設計層を仕込む。</td><td>若年世代の「<strong>美的選別</strong>」（弱いシグナル・中）</td></tr>
+    </tbody>
+  </table>
+  <p>以降の各章は、この3地平の視座から服飾と美を読む。第1〜2章で現行地平（H1）の構造と兆しを、第3〜5章で移行（H2）に働く力を、第6〜8章で新パラダイム（H3）へ向けた構えとシナリオを扱う。</p>
+</section>
+
+<!-- 1 SCQA -->
+<section class="ch">
+  <div class="ch-num">01 — 現在の地平（H1）· PRESENT HORIZON</div>
+  <h2>成熟した巨大産業で、価値の源泉だけが移動している
+    <span class="sw">So-What：経営者が問うべきは「どう安く速くつくるか」ではなく「どの美の様式に正当性を与え、その体験をどう独占するか」である。</span></h2>
+  <div class="lead"><strong>Situation.</strong> 世界のアパレル市場は2025年に約<strong>110兆円</strong>、技術繊維は37.6兆円に達する巨大産業である。素材も生産も需要も成熟しきっている。</div>
+  <p><strong>Complication（何が変わったか）。</strong>成熟の内側で、価値の源泉が静かに移動した。繊維製品の製造は営業利益率中央値4.77%のコモディティに沈む一方、垂直統合とブランドで「様式を纏わせる体験」を握った企業だけが二桁の利益を得ている。同時に、EUのファストファッション広告規制、循環経済への強制、消費上位層への環境批判が、「どの様式が社会的に許されるか」という正当性の争いを前面に押し出した。若年世代の「美的選別」という弱いシグナルは、効率と安全保障を至上価値とする2025年の支配的世界観への反作用として現れている。</p>
+  <p><strong>Question（核心の問い）。</strong>素材でも価格でも競えないこの産業で、日本の事業者は「美の纏い方」を軸にどこで新しい産業ポジションを創れるのか。</p>
+  <p><strong>Answer（本レポートの答えの予告）。</strong>勝ち筋は「素材の川上」ではなく「様式の正当性×体験の垂直統合×薄い担い手の囲い込み」の三点にある。以下、論点を分解して実証する。</p>
+  <table>
+    <caption>図表1 — 服飾・美をめぐる市場と規制の実データ（2025年前後）。出典は付録に記載。</caption>
+    <thead><tr><th>領域</th><th>実データ</th><th>出典</th></tr></thead>
+    <tbody>
+      <tr><td class="h">世界アパレル市場</td><td class="n">約110兆5,000億円（2025）</td><td>The Business Research Company</td></tr>
+      <tr><td class="h">技術繊維市場</td><td class="n">約37兆6,500億円（2025）</td><td>The Business Research Company</td></tr>
+      <tr><td class="h">ビューティー市場（日本国策）</td><td class="n">10兆円構想</td><td>内閣府（Jビューティー）</td></tr>
+      <tr><td class="h">ファッション循環経済機会</td><td class="n">5,000億ドル（約75兆円）</td><td>Ellen MacArthur Foundation</td></tr>
+      <tr><td class="h">EU規制圧力</td><td>ウルトラ・ファストファッション広告禁止 法案合意</td><td>フランス上下両院合同委</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- 2 MECE issue tree -->
+<section class="ch">
+  <div class="ch-num">02 — 洞察の論点構造 · ISSUE STRUCTURE</div>
+  <h2>問いは3つの独立した論点に分解できる
+    <span class="sw">So-What：この3論点を別々に解けば、どこに投資しどこから撤退するかが構造的に決まる。</span></h2>
+  <p>核心の問い「服飾と美でどこに新産業ポジションを創るか」を、漏れなく重なりなく（MECE）分解する。3つの枝はそれぞれ独立に検証でき、後段の診断章に対応する。</p>
+  <div class="tree">
+    <div class="q0">核心の問い：服飾と美で、日本はどこに新しい産業ポジションを創れるか</div>
+    <div class="q1"><b>論点A｜利潤はどこにあるか</b>　── 製造か、体験・様式か。価値の源泉の所在（第3章）</div>
+    <div class="q1"><b>論点B｜何が支配的設計を決めるか</b>　── 技術か、美意識×倫理の正当性か（第4章）</div>
+    <div class="q1"><b>論点C｜日本はどの空白を取れるか</b>　── 素材の川上か、体験・規制・需要の設計か（第5章）</div>
+  </div>
+  <p>各論点に対する本レポートの仮説は、順に「利潤は体験・様式に移った」「支配的設計は倫理的正当性が決める」「日本の勝ち筋は素材でなく設計層の空白にある」である。以下で実データに照らして検証する。</p>
+</section>
+
+<!-- 3 診断A -->
+<section class="ch">
+  <div class="ch-num">03 — 利潤の移動を読む（H1→H2）· SHIFTING PROFIT</div>
+  <h2>利潤は「布をつくる」から「様式を纏わせる」へ移った
+    <span class="sw">So-What：製造能力への投資は中央値5%の罠に落ちる。投資すべきは垂直統合された体験の設計である。</span></h2>
+  <div class="lead">事実：日本の<strong>繊維製品業の営業利益率は中央値4.77%</strong>（n=1,835社、上位25%でも10.1%）。対してファーストリテイリングはFY2025に<strong>営業利益率16.2%</strong>を実現した。</div>
+  <p>この差は偶然ではない。ファーストリテイリングは売上3兆4,005億円（前年比+9.6%）・営業利益5,511億円（+13.6%）を、素材の優位ではなく<strong>SPA（製造小売）による垂直統合</strong>と、UNIQLOという「様式」への支配から得ている。国内ユニクロは2,519店で2兆9,363億円、GUは486店で3,307億円。製造の川上（繊維製品4.77%）と川下の体験（16.2%）のあいだに、3倍以上の利潤プールの断層がある。</p>
+  <p>歴史的にも同じ構造が繰り返されてきた。産業創造の事例が示す教訓は明快である。<strong>綿紡績業</strong>で覇権を握ったのは、紡績技術そのものではなく「汎用技術を収益に変える新しい組織形態を発明した者」だった。<strong>合成染料産業</strong>で勝ったのは、染料分子ではなく「企業内研究所というR&Dの制度化」を最初に実装した者だった。素材は模倣される。組織と制度は模倣されにくい。</p>
+  <h3><span class="an">So-What｜</span>製造原価の削減競争から降り、体験の垂直統合に資本を移す</h3>
+  <p>したがって経営判断としては、素材技術・製造能力への追加投資を「中央値5%の罠」として抑制し、資本を「美の様式を定義し、それを纏う体験を川下まで統合する」層へ集中させるべきである。ここが唯一、二桁の利潤プールに手が届く場所である。</p>
+  <table>
+    <caption>図表2 — 利潤プールの断層（ifb JSIC業種別 営業利益率 中央値・実測）。</caption>
+    <thead><tr><th>層</th><th>業種（JSIC）</th><th>営業利益率 中央値</th><th>標本数</th></tr></thead>
+    <tbody>
+      <tr><td class="h">製造の川上</td><td>繊維製品</td><td class="n">4.77%</td><td class="n">1,835</td></tr>
+      <tr><td class="h">近接（美容素材）</td><td>化学</td><td class="n">7.62%</td><td class="n">7,127</td></tr>
+      <tr><td class="h">流通</td><td>卸売・小売</td><td class="n">5.74%</td><td class="n">24,046</td></tr>
+      <tr><td class="h">体験・様式（垂直統合）</td><td>ファーストリテイリング FY2025</td><td class="n">16.2%</td><td class="n">単体</td></tr>
+    </tbody>
+  </table>
+  <svg viewBox="0 0 640 210" width="100%" style="margin:8px 0 4px" role="img" aria-label="営業利益率の断層バーチャート">
+    <line x1="150" y1="18" x2="150" y2="176" stroke="#DEDEDE" stroke-width="1"/>
+    <line x1="150" y1="176" x2="628" y2="176" stroke="#0E0E0E" stroke-width="1.5"/>
+    <!-- scale: 0-18% mapped to 150-620 (width 470 for 18) => 26.1px per % -->
+    <g font-family="Noto Sans JP,sans-serif" font-size="12">
+      <!-- 繊維製品 4.77 -->
+      <text x="142" y="34" text-anchor="end" fill="#3A3A3A">繊維製品（製造）</text>
+      <rect x="150" y="24" width="125" height="16" fill="#E8B8B0"/>
+      <text x="283" y="36" fill="#9A0F00" font-weight="700">4.77%</text>
+      <!-- 卸売小売 5.74 -->
+      <text x="142" y="66" text-anchor="end" fill="#3A3A3A">卸売・小売</text>
+      <rect x="150" y="56" width="150" height="16" fill="#E8B8B0"/>
+      <text x="308" y="68" fill="#9A0F00" font-weight="700">5.74%</text>
+      <!-- 化学 7.62 -->
+      <text x="142" y="98" text-anchor="end" fill="#3A3A3A">化学（美容素材近接）</text>
+      <rect x="150" y="88" width="199" height="16" fill="#E06050"/>
+      <text x="357" y="100" fill="#9A0F00" font-weight="700">7.62%</text>
+      <!-- FR 16.2 -->
+      <text x="142" y="140" text-anchor="end" fill="#0E0E0E" font-weight="700">体験・様式（FR FY2025）</text>
+      <rect x="150" y="130" width="423" height="16" fill="#CC1400"/>
+      <text x="581" y="142" fill="#CC1400" font-weight="700">16.2%</text>
+      <text x="150" y="196" fill="#6E6E6E" font-size="11">FIG. 図表2b — 製造(4.77%)と垂直統合体験(16.2%)の間に3倍超の利潤プール断層（ifb JSIC中央値・FR実績）。</text>
+    </g>
+  </svg>
+</section>
+
+<!-- 4 診断B -->
+<section class="ch">
+  <div class="ch-num">04 — 支配的設計の転換（H2）· TRANSITION</div>
+  <h2>支配的設計を決めるのは技術ではなく「倫理的正当性」である
+    <span class="sw">So-What：規制と社会批判は脅威ではなく、正当性を武器化できる企業にとっての参入障壁になる。</span></h2>
+  <div class="lead">事実：EUは<strong>ウルトラ・ファストファッションの広告禁止</strong>へ動き、循環経済を<strong>5,000億ドル</strong>の機会（Ellen MacArthur Foundation）と規定し、欧州委員会は繊維循環経済を1,670億ユーロ規模で制度化しつつある。</div>
+  <p>服飾は流動期にある。複数の「美の様式」が競合し、どれが支配的設計に収束するかは、技術的合理性ではなく<strong>制度的正当性と社会的ナラティブ</strong>が決める。因果階層分析（CLA）でいえば、表層の流行（litany）ではなく、世界観（worldview）と神話（myth）の層で何が正当とされるかが勝敗を分ける。2025年の支配的世界観が「効率と安全保障の最適化」に傾くなか、安く・速く・大量に纏う様式は、ラナ・プラザ以降の労働安全問題と、上位10%消費者の環境負荷批判によって、正当性を急速に失いつつある。逆に、循環性・トレーサビリティ・作り手への敬意といった「倫理を織り込んだ美の様式」が、若年世代の「美的選別」という弱いシグナルに支えられて浮上している。</p>
+  <p>この判断は印象論ではない。フォーサイト分析（FICE）が実データから検出した、服飾・美に関わる3つの弱いシグナルが、その転換を裏づけている。</p>
+  <table>
+    <caption>図表3 — 服飾・美をめぐる弱いシグナル（signal.db 実測・composite_score上位のテーマ関連分）。単独ではノイズだが、3つを重ねると「安く速く大量」から「倫理を織り込んだ様式」への転換が読める。H1=現行地平／H2=移行／H3=新パラダイム。</caption>
+    <thead><tr><th style="width:44%">検出シグナル</th><th>類型</th><th>時間地平</th><th>影響度</th></tr></thead>
+    <tbody>
+      <tr><td>若年世代による脱グローバル化と「<strong>美的選別</strong>」</td><td>弱いシグナル</td><td class="n">H3（新パラダイム）</td><td class="n">中</td></tr>
+      <tr><td>テキスタイル産業の<strong>労働紛争</strong>と国際的波及</td><td>萌芽トレンド</td><td class="n">H1（現行）</td><td class="n">高</td></tr>
+      <tr><td><strong>人工合成繊維</strong>による繊維産業の革新</td><td>萌芽トレンド</td><td class="n">H2（移行）</td><td class="n">高</td></tr>
+    </tbody>
+  </table>
+  <p>3つのシグナルの時間地平がずれている点が重要である。労働紛争（H1）はいま制度化を迫り、合成繊維の革新（H2）は数年内に様式を揺らし、美的選別（H3）はその先の新しい支配的様式の芽である。この3層が同じ方向――「倫理と来歴を織り込んだ美」――を指すとき、支配的設計の転換は確度を増す。第8章のシナリオでは、この3シグナルを未来の分岐を早期に告げる先行指標として用いる。</p>
+  <p>ここで見誤ってはならないのは、規制と社会批判を「コスト」と読むか「堀」と読むかで戦略が正反対になる点である。トレーサビリティや循環設計を先んじて内製化した企業にとって、EU規制は<strong>後発を排除する参入障壁</strong>に転じる。染料産業でR&Dを制度化した先行者が後発を締め出したのと同じ構造である。</p>
+  <h3><span class="an">So-What｜</span>倫理的正当性を「守るコスト」でなく「攻める堀」として設計する</h3>
+  <p>経営判断としては、循環性・トレーサビリティ・労働倫理を、規制対応の後追いではなく、<strong>ブランドの美の様式そのものに先んじて織り込む</strong>。制度が厳しくなるほど、先行して正当性を内製した企業の相対優位が増す設計にする。</p>
+</section>
+
+<!-- 5 診断C -->
+<section class="ch">
+  <div class="ch-num">05 — 担い手の空白（H2→H3）· CAPACITY GAP</div>
+  <h2>日本の勝ち筋は素材の川上でなく、薄い「設計層」の空白にある
+    <span class="sw">So-What：追い風（10兆円国策）はあるが担い手が足りない。空白の担い手を先に囲い込んだ者が産業を握る。</span></h2>
+  <div class="lead">事実：内閣府は<strong>ビューティー10兆円市場</strong>を国策に掲げるが、勝敗を分ける研究者・人材供給のうち<strong>ユーザー研究・HCI／規制・制度設計／需要設計（マーケター）／生産技術</strong>が国際的に相対的に薄い。</div>
+  <p>日本は素材・精密技術には厚い供給を持つ。しかし「美の纏い方」で勝つために本当に必要なのは、素材の物性ではなく、<strong>体験を設計する力（ユーザー研究・HCI）、正当性を制度に翻訳する力（規制・制度設計）、需要を創る力（需要設計・マーケティング）</strong>である。産業創造の理論が示すとおり、分散した前提を束ねる「統合点の質」こそが新産業の成否を最も強く予測する。日本の弱点は素材ではなく、この統合を担う人材クラスターの薄さにある。</p>
+  <p>裏を返せば、この空白は機会である。10兆円のビューティー国策という需要側の追い風が確定している一方で、それを担う設計層が未形成なら、<strong>その担い手を最初に囲い込んだ事業者が産業ポジションを独占できる</strong>。染料産業で企業内研究所を最初に作った者が覇権を握ったのと同じ論理である。</p>
+  <h3><span class="an">So-What｜</span>素材でなく「体験・規制・需要の設計者」を先に囲い込む</h3>
+  <p>したがって基盤投資は、素材R&Dではなく、薄い担い手＝体験設計者・制度設計者・需要設計者を採用・提携・育成で先取りするクラスター形成に向ける。ここが日本が国際的に取り得る唯一の構造的な空白である。</p>
+  <table>
+    <caption>図表4 — 日本の担い手供給ギャップ（産業創造モデル icfm_jp_supply 実測・研究者数と供給水準）。勝敗を分ける設計層はすべて moderate、模倣されやすい素材・生産系だけが rich。</caption>
+    <thead><tr><th>必要な担い手</th><th>役割</th><th>研究者数</th><th>供給水準</th></tr></thead>
+    <tbody>
+      <tr><td class="h">ユーザー研究・HCI</td><td>「纏う体験」の設計</td><td class="n">8,770</td><td class="n">moderate（相対的に薄い）</td></tr>
+      <tr><td class="h">規制・制度設計</td><td>倫理的正当性の制度化</td><td class="n">8,197</td><td class="n">moderate（相対的に薄い）</td></tr>
+      <tr><td class="h">需要設計・マーケター</td><td>美の様式への需要創出</td><td class="n">7,414</td><td class="n">moderate（相対的に薄い）</td></tr>
+      <tr><td class="h">デザイナー・様式確立者</td><td>美の様式そのものの確立</td><td class="n">4,947</td><td class="n">moderate（相対的に薄い）</td></tr>
+      <tr><td class="h">素材・生産技術</td><td>川上の製造</td><td class="n">—</td><td class="n">rich（厚い＝差別化にならない）</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- 6 提言 -->
+<section class="ch">
+  <div class="ch-num">06 — 未来への構え（H1/H2/H3）· POSTURE</div>
+  <h2>90日・180日・365日で「様式・正当性・担い手」を押さえる
+    <span class="sw">So-What：この順序で実行すれば、検証されないまま大型投資に走るリスクを避けながら産業ポジションを構築できる。</span></h2>
+  <div class="rec">
+    <h4>提言1｜「美の様式＝体験」を定義し、ユニットエコノミクスを検証する</h4>
+    <div class="own">実行主体：<b>事業責任者＋体験設計リード</b>　／　論点A（利潤の所在）に対応</div>
+    <ul>
+      <li><span class="ph">90日</span><b>クイックウィン</b>：単一の「纏い方」（例：一着を長く美しく纏う／循環を前提に選ぶ）に絞ったパイロット体験を1つ立て、垂直統合の粗利とLTVを実測する。</li>
+      <li><span class="ph">180日</span>粗利が製造中央値（約5%）でなく二桁に届く体験モデルだけを残し、川下（購入後の手入れ・再流通）まで統合する。</li>
+      <li><span class="ph">365日</span>検証済みの体験を軸に、垂直統合ブランドとしてスケールさせる。</li>
+    </ul>
+  </div>
+  <div class="rec">
+    <h4>提言2｜倫理的正当性を先行内製し、規制を堀に変える</h4>
+    <div class="own">実行主体：<b>サステナビリティ／法務・渉外</b>　／　論点B（支配的設計）に対応</div>
+    <ul>
+      <li><span class="ph">90日</span><b>クイックウィン</b>：EUのファストファッション規制・循環経済要件を棚卸しし、自社の「美の様式」に織り込める正当性要素（循環・トレーサビリティ・労働倫理）を1つ実装する。</li>
+      <li><span class="ph">180日</span>トレーサビリティを製品体験の一部（来歴の可視化）としてブランド価値に転化する。</li>
+      <li><span class="ph">365日</span>先行内製した正当性を、後発が越えにくい参入障壁として明文化・標準化に働きかける。</li>
+    </ul>
+  </div>
+  <div class="rec">
+    <h4>提言3｜薄い設計層の担い手を囲い込むクラスターを組成する</h4>
+    <div class="own">実行主体：<b>経営トップ＋人材・アライアンス</b>　／　論点C（日本の空白）に対応</div>
+    <ul>
+      <li><span class="ph">90日</span><b>クイックウィン</b>：ユーザー研究・HCI／規制設計／需要設計の外部人材3名を、10兆円ビューティー国策の文脈で採用・提携する。</li>
+      <li><span class="ph">180日</span>大学・研究機関・自治体（国策予算）と統合点を形成し、素材でなく設計を担うクラスターを立ち上げる。</li>
+      <li><span class="ph">365日</span>クラスターを核に、体験・正当性・需要を一気通貫で設計できる組織能力を制度化する。</li>
+    </ul>
+  </div>
+</section>
+
+<!-- 7 事業妥当性 -->
+<section class="ch">
+  <div class="ch-num">07 — 成立条件 · VIABILITY</div>
+  <h2>ユニットエコノミクスは「製造原価率」でなく「体験の粗利」で立つ
+    <span class="sw">So-What：この事業が成立する条件は、垂直統合の粗利がセクター中央値の2倍以上を維持できるかどうか、の一点に集約される。</span></h2>
+  <p>事業妥当性は、市場規模ではなく<strong>単位あたりの利潤構造</strong>で判定する。前提となる実数は、繊維製品業の営業利益率中央値4.77%（下限シナリオ）と、垂直統合ブランドの16.2%（上限シナリオ、ファーストリテイリングFY2025）である。この事業が成立する必要条件は、パイロット体験のユニットエコノミクスが下限（製造中央値）を明確に超え、上限に接近する垂直統合の粗利を示すことである。</p>
+  <p>市場規模との整合も取れている。世界アパレル110兆円のうち、循環・体験へ移る利潤プールはEllen MacArthur Foundationが5,000億ドル規模と試算し、日本ではビューティー10兆円国策が需要側の受け皿になる。ニッチな体験事業であっても、この構造的な資金移動に乗る限り、単位経済は成立し得る。</p>
+  <div class="callout"><span class="k">成立条件（感度の要）</span>本事業の成否は、① パイロット体験の粗利が製造中央値（約5%）を明確に超えるか、② 正当性の内製が規制強化局面で相対優位に転じるか、③ 薄い担い手を先に囲い込めるか、の3条件の同時成立に依存する。1つでも崩れれば、投資は下限シナリオ（コモディティ製造）に沈む。</div>
+</section>
+
+<!-- 8 不確実性と反証 -->
+<section class="ch">
+  <div class="ch-num">08 — シナリオと反証（H3の分岐）· SCENARIOS</div>
+  <h2>この戦略が外れる条件と、撤退の判断基準
+    <span class="sw">So-What：反証条件と撤退線を先に定めておくことが、成熟産業での過剰投資を防ぐ唯一の規律である。</span></h2>
+  <p>本レポートの主張は「必要条件」の分析であり、成功を保証しない。需要の実在・支配的設計の帰趨・補完資産の配置という下流条件は不確実性が大きい。そこで、勝敗を分ける2つの軸で未来を4つに割り、それぞれで何が起き・何を監視し・どう動くかを定める。</p>
+  <p>軸は、第4章・第5章の診断から導かれる。<strong>縦軸＝倫理的正当性が制度化するか</strong>（EU規制・循環経済が支配的設計を規定するか）、<strong>横軸＝垂直統合体験の粗利が立つか</strong>（体験がセクター中央値4.77%を明確に超えるか）。各シナリオには、それが現実化しつつあることを早期に告げる<strong>監視シグナル（先行指標）</strong>を、FICEが検出した実シグナルに紐づけて置く。</p>
+  <table>
+    <caption>図表5 — 服飾・美の4シナリオ（2×2）。「監視シグナル」はFICE検出の実シグナル（H1=現行地平／H2=移行／H3=新パラダイム）に対応し、どのシナリオへ動いているかを早期に判別する先行指標である。</caption>
+    <thead><tr><th style="width:19%">シナリオ</th><th style="width:31%">起きること（ナラティブ）</th><th style="width:29%">監視シグナル（先行指標）</th><th style="width:21%">戦略含意</th></tr></thead>
+    <tbody>
+      <tr>
+        <td class="h">A 本命<br>「纏いの再定義」<br><span style="font-weight:400;color:var(--ink-mute)">正当性◯×粗利◯</span></td>
+        <td>倫理を織り込んだ美の様式が支配的設計に収束。垂直統合ブランドが二桁利潤で産業ポジションを確立する。</td>
+        <td>「美的選別」が周縁から主流へ（<strong>H3・弱いシグナル</strong>が拡大）／EU規制の域外適用が進展／パイロット粗利が中央値を明確に超える</td>
+        <td>全張り。提言1〜3を並走で加速し、様式・正当性・担い手を一気に押さえる。</td>
+      </tr>
+      <tr>
+        <td class="h">B 規制先行<br>「体験未成熟」<br><span style="font-weight:400;color:var(--ink-mute)">正当性◯×粗利✗</span></td>
+        <td>正当性は堀になるが、体験の粗利が中央値を超えずコスト倒れ。規制対応費だけが先行する。</td>
+        <td>「テキスタイル産業の労働紛争」が制度化を促す（<strong>H1・萌芽トレンド</strong>）一方、パイロットのLTVが伸びない</td>
+        <td>正当性資産（トレーサビリティ）は保持しつつ、体験モデルを別の「纏い方」へピボット（提言1を再設計）。</td>
+      </tr>
+      <tr>
+        <td class="h">C 様式乱立<br>「模倣戦」<br><span style="font-weight:400;color:var(--ink-mute)">正当性✗×粗利◯</span></td>
+        <td>粗利は立つが正当性が分散し支配的設計が決まらず、体験が急速に模倣され価格競争へ回帰する。</td>
+        <td>「合成繊維による産業革新」が汎用化を加速（<strong>H2・萌芽トレンド</strong>）／規制が域内に留まり模倣ブランドが増殖</td>
+        <td>正当性の内製を最優先で加速し、標準化・制度化で後発を締め出す（提言2を前倒し）。</td>
+      </tr>
+      <tr>
+        <td class="h">D コモディティ回帰<br><span style="font-weight:400;color:var(--ink-mute)">正当性✗×粗利✗</span></td>
+        <td>様式も正当性も立たず、製造の中央値4.77%へ沈む。垂直統合の前提が崩れる。</td>
+        <td>2四半期連続で粗利が中央値未達、かつ規制が停滞（監視シグナルがいずれも点灯せず）</td>
+        <td>撤退。垂直統合投資を止め、製造受託か提携へ縮退する（撤退線に従う）。</td>
+      </tr>
+    </tbody>
+  </table>
+  <p>4象限のうちどこへ動いているかは、需要調査でなく<strong>上表の監視シグナルの点灯順で先行判別できる</strong>。「美的選別」（H3）が主流化に向かえばA、「労働紛争」（H1）が制度化を先導し粗利が付いてこなければB、「合成繊維の汎用化」（H2）が模倣を加速すればC、というように、シグナルの時間地平が早期警戒として機能する。</p>
+  <div class="callout"><span class="k">反証条件・撤退線（事前登録）</span>
+    <strong>反証条件：</strong>パイロット体験のユニットエコノミクスが2四半期連続で繊維製品中央値（4.77%）を超えられない場合、「利潤は体験に移った」という主張はこの事業では反証される。<br>
+    <strong>撤退線：</strong>(1) 粗利が下限シナリオ（D）に沈む、(2) 薄い担い手を12か月で囲い込めない、(3) 正当性の内製が規制強化局面で相対優位に転じない ── のいずれかが確定した時点で、垂直統合投資を止め、製造受託か提携へ縮退する。撤退は敗北でなく、設計された判断行為である。</div>
+</section>
+
+<!-- 付録 -->
+<section class="ch appendix">
+  <div class="ch-num">APPENDIX</div>
+  <h2>出典トレース</h2>
+  <table>
+    <thead><tr><th>主張・数値</th><th>出典（機関・年）</th></tr></thead>
+    <tbody>
+      <tr><td>世界アパレル市場 約110.5兆円／技術繊維 37.6兆円（2025）</td><td>The Business Research Company, Apparel / Technical Textiles Market Report 2026（ITT-DB market_size）</td></tr>
+      <tr><td>繊維製品 営業利益率 中央値4.77%(n=1,835)／化学7.62%／卸売小売5.74%</td><td>産業財務ベンチマーク（ifb-db sector_benchmark, JSIC, latest）</td></tr>
+      <tr><td>ファーストリテイリング FY2025 売上3兆4,005億円(+9.6%)・営業利益5,511億円(+13.6%)・ユニクロ国内2,519店2兆9,363億円・GU3,307億円486店</td><td>FAST RETAILING CO., LTD.（mkt-db market_size）</td></tr>
+      <tr><td>ファッション循環経済 5,000億ドル機会</td><td>Ellen MacArthur Foundation（mkt-db）</td></tr>
+      <tr><td>繊維循環経済 1,670億ユーロ</td><td>European Commission（mkt-db）</td></tr>
+      <tr><td>ウルトラ・ファストファッション広告禁止 法案合意</td><td>フランス上下両院合同委（FICE signal / pestle-db）</td></tr>
+      <tr><td>ビューティー10兆円市場 国策構想</td><td>内閣府（FICE pestle-db 政治・経済カテゴリ）</td></tr>
+      <tr><td>上位10%消費者の環境負荷／ラナ・プラザ後の労働安全改革</td><td>FICE 環境シグナル・歴史変動（pestle-db / si_events.db）</td></tr>
+      <tr><td>綿紡績業＝組織形態の発明／合成染料産業＝R&D制度化 の教訓</td><td>産業創造知識DB（ick.db ick_industry_genesis_cases）</td></tr>
+      <tr><td>担い手供給ギャップ（HCI／規制設計／需要設計／生産技術）</td><td>産業創造モデル 研究者供給（ick.db icfm_jp_supply）</td></tr>
+      <tr><td>若年世代の「美的選別」／2025年「要塞都市」世界観</td><td>FICE シグナル・CLA因果階層分析（signal.db / integrated_cla 2025）</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<footer>
+  <b>服飾と美の纏い方 — 新産業ポジション創出の戦略レポート</b><br>
+  ミラツク ／ 2026-07-08 作成。全数値は実在の公開データ（産業財務ベンチマーク・市場サイジング・産業テーマ・産業創造知識・PESTLE/シグナル/CLA）に接地し、出典を付録に全件トレースした。反証条件・撤退線を本文第8章に明示している。<br>
+  作成基盤：FICE（Foresight × Industry-Creation Engine）検討 ＋ 戦略コンサルレポート解剖学（SCQA／MECE／アクションタイトル／So-What／CGQ品質ゲート）。
+</footer>
+
+</div>
+</body>
+</html>

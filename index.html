@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ja" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>服飾と美の纏い方 — 未来洞察レポート ポータル</title>
+<link rel="icon" href="https://esse-sense.com/favicon.ico">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700;900&family=Noto+Serif+JP:wght@400;700;900&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FFFFFF;--card:#FFFFFF;--card-hover:#FAFAF7;--ink:#121212;--ink-soft:#3A3A3A;--text-secondary:#555;
+--text-muted:#6B6B6B;--accent:#CC1400;--accent-deep:#9A0F00;--accent-mute:#F8E5E2;--border:#D9D9D9;--border-light:#EEE;--surface:#F7F7F5;
+--font:"Noto Sans JP","Hiragino Sans",sans-serif;--serif:"Noto Serif JP",serif;--mono:"Fira Code",monospace;}
+[data-theme="dark"]{--bg:#121212;--card:#1A1A1A;--card-hover:#222;--ink:#E6E6E6;--ink-soft:#C4C4C4;--text-secondary:#AAA;
+--text-muted:#8A8A8A;--accent:#FF4030;--accent-deep:#FF6050;--accent-mute:rgba(255,64,48,.12);--border:#333;--border-light:#2A2A2A;--surface:#1A1A1A;}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:var(--font);line-height:1.9;letter-spacing:.02em;
+font-feature-settings:"palt";-webkit-font-smoothing:antialiased}
+.top-bar{position:sticky;top:0;height:52px;background:var(--bg);border-top:4px solid var(--accent);
+border-bottom:1px solid var(--border-light);display:flex;align-items:center;justify-content:space-between;padding:0 26px;z-index:100}
+.brand{font-family:var(--serif);font-weight:700;font-size:16px}.brand span{color:var(--accent)}
+.theme-toggle{background:none;border:1px solid var(--border);color:var(--text-secondary);padding:5px 14px;border-radius:2px;
+cursor:pointer;font-size:12px;font-family:var(--font)}
+.theme-toggle:hover{border-color:var(--accent);color:var(--accent)}
+.wrap{max-width:1000px;margin:0 auto;padding:0 26px}
+.hero{padding:56px 0 40px;border-bottom:1px solid var(--border)}
+.eyebrow{font-size:12.5px;letter-spacing:.22em;color:var(--accent);text-transform:uppercase;font-weight:700;margin-bottom:18px}
+h1{font-family:var(--serif);font-weight:900;font-size:38px;line-height:1.32;margin-bottom:18px}
+.hero .sub{font-size:16px;color:var(--text-secondary);line-height:1.9;max-width:760px;margin-bottom:22px}
+.hero-meta{display:flex;gap:26px;flex-wrap:wrap;font-size:12px;color:var(--text-muted);font-family:var(--mono);
+border-top:1px solid var(--border-light);padding-top:16px}
+.hero-meta b{color:var(--ink)}
+.gt{background:var(--ink);color:var(--bg);padding:26px 30px;border-radius:3px;margin:40px 0}
+[data-theme="dark"] .gt{background:#000}
+.gt .k{font-size:10.5px;letter-spacing:.18em;color:var(--accent);font-weight:700;text-transform:uppercase;margin-bottom:12px}
+.gt p{font-size:16px;line-height:1.9;margin:0}
+.gt strong{color:var(--bg);text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:4px}
+[data-theme="dark"] .gt p,[data-theme="dark"] .gt strong{color:#E6E6E6}
+.sect-label{font-size:12px;letter-spacing:.16em;color:var(--accent);text-transform:uppercase;font-weight:700;margin:44px 0 6px}
+h2{font-family:var(--serif);font-size:24px;font-weight:700;margin-bottom:22px}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-bottom:20px}
+.rcard{border:1px solid var(--border);border-radius:5px;overflow:hidden;background:var(--card);display:flex;flex-direction:column;transition:.2s}
+.rcard:hover{border-color:var(--accent);box-shadow:0 6px 24px rgba(0,0,0,.08)}
+.rcard .thumb{height:200px;overflow:hidden;border-bottom:1px solid var(--border-light);background:var(--surface)}
+.rcard .thumb img{width:100%;height:100%;object-fit:cover;object-position:top}
+.rcard .body{padding:22px 24px 24px;display:flex;flex-direction:column;flex:1}
+.rcard .badge{display:inline-block;align-self:flex-start;font-size:10.5px;font-weight:700;letter-spacing:.1em;
+background:var(--accent-mute);color:var(--accent-deep);padding:3px 10px;border-radius:2px;margin-bottom:12px}
+.rcard h3{font-size:19px;font-weight:700;margin-bottom:6px}
+.rcard .lead{font-size:13.5px;color:var(--text-secondary);line-height:1.8;margin-bottom:14px}
+.rcard ul{list-style:none;margin:0 0 18px;padding:0}
+.rcard li{position:relative;padding-left:18px;font-size:13px;color:var(--text-secondary);margin-bottom:7px;line-height:1.6}
+.rcard li::before{content:"—";position:absolute;left:0;color:var(--accent);font-weight:700}
+.rcard .actions{margin-top:auto;display:flex;gap:10px;align-items:center}
+.btn{display:inline-block;background:var(--accent);color:#fff;font-size:13.5px;font-weight:700;padding:10px 20px;
+border-radius:3px;text-decoration:none;transition:.15s}
+.btn:hover{background:var(--accent-deep)}
+.btn.pdf{background:none;color:var(--accent);border:1px solid var(--border);font-weight:500}
+.btn.pdf:hover{border-color:var(--accent)}
+.figrow{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0 8px}
+.fig-chip{font-size:11.5px;font-family:var(--mono);border:1px solid var(--border);border-radius:2px;padding:4px 9px;color:var(--text-secondary)}
+.scen{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:12px 0 24px}
+.scard{border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:3px;padding:14px 18px}
+.scard h4{font-size:14.5px;margin-bottom:5px}.scard h4 span{color:var(--text-muted);font-weight:400;font-size:12px}
+.scard p{font-size:12.5px;color:var(--text-secondary);line-height:1.7;margin:0}
+.scard.grey{border-left-color:#9A9A9A}
+.tri{display:flex;gap:0;margin:14px 0 6px;border:1px solid var(--border);border-radius:3px;overflow:hidden}
+.tri div{flex:1;padding:12px 14px;font-size:12.5px;line-height:1.6}
+.tri div:not(:last-child){border-right:1px solid var(--border-light)}
+.tri .h{font-weight:700;font-size:11px;letter-spacing:.05em;display:block;margin-bottom:4px}
+.tri .t1 .h{color:var(--text-muted)}.tri .t2 .h{color:var(--accent-deep)}.tri .t3 .h{color:var(--accent)}
+footer{border-top:1px solid var(--border-light);margin-top:50px;padding:26px 0 70px;font-size:11.5px;color:var(--text-muted);
+font-family:var(--mono);line-height:1.8}
+@media(max-width:760px){.cards,.scen{grid-template-columns:1fr}.tri{flex-direction:column}h1{font-size:28px}}
+</style>
+</head>
+<body>
+<div class="top-bar">
+  <div class="brand">ミラツク<span>／</span>esse-sense &nbsp;·&nbsp; Foresight Report</div>
+  <button class="theme-toggle" onclick="tg()">◐ 表示切替</button>
+</div>
+
+<div class="wrap">
+<section class="hero">
+  <div class="eyebrow">服飾と美の未来洞察 · Foresight Report Portal</div>
+  <h1>服飾と美の纏い方<br>3つの地平で読む、美の様式の転換</h1>
+  <p class="sub">兆し・メガトレンド・因果階層・歴史の韻を重ね、4つの未来社会を Three Horizons（H1 現行／H2 移行／H3 新パラダイム）の時間軸で描き、経営判断への含意へ翻訳した未来洞察レポート。まとめ版と詳細版を、この一枚から読めます。</p>
+  <div class="hero-meta">
+    <div><b>視座</b> フォーサイト（Three Horizons × 兆し × シナリオ × CLA）</div>
+    <div><b>接地</b> 実データDB（ifb · mkt · itt · ick · signal · pestle · cla）</div>
+    <div><b>作成</b> ミラツク ／ 2026-07-08</div>
+  </div>
+</section>
+
+<div class="gt">
+  <div class="k">中核洞察 — Core foresight</div>
+  <p>服飾と美の支配的様式は、いま<strong>「安く・速く・大量に纏う」から「倫理と来歴を織り込んで纏う」へ転換しつつある</strong>。H1の労働紛争、H2の合成繊維革新と垂直統合、H3の「美的選別」という3つの兆しが同じ方向を指す。経営判断は、移りゆく利潤プール（体験）と、次の様式に正当性を与える設計層を先に押さえること。</p>
+</div>
+
+<div class="sect-label">Two Editions</div>
+<h2>2つの版を、目的に合わせて</h2>
+<div class="cards">
+  <div class="rcard">
+    <a class="thumb" href="report.html"><img src="preview.png" alt="まとめ版プレビュー"></a>
+    <div class="body">
+      <span class="badge">まとめ版 · 約10分</span>
+      <h3>エグゼクティブ・サマリー版</h3>
+      <p class="lead">結論先行で全体像を素早くつかむための簡易版。Three Horizons 図と4シナリオ表、経営者の4判断、反証・撤退条件を1本に凝縮。</p>
+      <ul>
+        <li>SCQA・MECEイシューツリー・アクションタイトル</li>
+        <li>Three Horizons 図・4シナリオ2×2表・監視シグナル</li>
+        <li>利潤断層（製造4.77%↔垂直統合16.2%）の実データ</li>
+      </ul>
+      <div class="actions">
+        <a class="btn" href="report.html">まとめ版を読む →</a>
+        <a class="btn pdf" href="report.pdf">PDF</a>
+      </div>
+    </div>
+  </div>
+  <div class="rcard">
+    <a class="thumb" href="report-detailed.html"><img src="preview-detailed.png" alt="詳細版プレビュー"></a>
+    <div class="body">
+      <span class="badge">詳細版 · 約5万字・全17章</span>
+      <h3>フル・フォーサイトレポート</h3>
+      <p class="lead">4つの未来社会を H1→H2→H3 の時間軸で精緻に描いた詳細版。図版10点・サイドバー目次・ダークモード対応のテキストブック様式。</p>
+      <ul>
+        <li>現在の地平（兆し・PESTLE）／転換を駆動する力（メガトレンド・CLA・歴史）</li>
+        <li>4シナリオの未来社会描写（人の一日・店・値段・規制・働き方）</li>
+        <li>経営判断への翻訳（4意思決定・未来への構え・反証条件）</li>
+      </ul>
+      <div class="actions">
+        <a class="btn" href="report-detailed.html">詳細版を読む →</a>
+        <a class="btn pdf" href="report-detailed.pdf">PDF</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="figrow">
+  <span class="fig-chip">図1 利潤断層</span>
+  <span class="fig-chip">図2 メガトレンド×地平</span>
+  <span class="fig-chip">図3 CLA 4層</span>
+  <span class="fig-chip">図4 産業ライフサイクル</span>
+  <span class="fig-chip">図5 4シナリオ2×2</span>
+  <span class="fig-chip">図6 Three Horizons</span>
+  <span class="fig-chip">図7–10 シナリオ時間軸帯</span>
+</div>
+
+<div class="sect-label">Three Horizons</div>
+<h2>3つの地平で読む</h2>
+<div class="tri">
+  <div class="t1"><span class="h">H1 現行（〜数年）</span>「安く・速く・大量」の様式。製造は営業利益率中央値4.77%。兆し＝労働紛争。守りながら利潤を回収する。</div>
+  <div class="t2"><span class="h">H2 移行（数年〜）</span>合成繊維革新・垂直統合（16.2%）・EU規制の制度化。兆し＝合成繊維革新。様式が揺れる実験場。</div>
+  <div class="t3"><span class="h">H3 その先</span>倫理と来歴を織り込んだ「美的選別」。兆し＝美的選別。次の支配的様式に設計層を仕込む。</div>
+</div>
+
+<div class="sect-label">Four Scenarios</div>
+<h2>4つの未来社会</h2>
+<div class="scen">
+  <div class="scard"><h4>A 纏いの再定義 <span>正当性◯ × 粗利◯（本命）</span></h4><p>倫理と来歴が美の条件に。垂直統合ブランドが二桁利潤で産業ポジションを確立する上昇軌道。</p></div>
+  <div class="scard grey"><h4>B 規制先行・体験未成熟 <span>正当性◯ × 粗利✗</span></h4><p>正しさは制度化するが体験の粗利が立たず、皆が中央値4.77%近傍の薄利で競う。正しさは増えるが利益は細る。</p></div>
+  <div class="scard grey"><h4>C 様式乱立・模倣戦 <span>正当性✗ × 粗利◯</span></h4><p>粗利は立つが正当性が分散し、優れた体験が模倣される。共通基準なき小王国の群れ。稼げるが安定しない。</p></div>
+  <div class="scard grey"><h4>D コモディティ回帰 <span>正当性✗ × 粗利✗</span></h4><p>様式も正当性も立たず、産業が製造の中央値4.77%へ沈む。中間層が消え、美が価格に還元される下降軌道。</p></div>
+</div>
+
+</div>
+
+<footer>
+<div class="wrap">
+  服飾と美の纏い方 — 未来洞察レポート ポータル ／ ミラツク ／ 2026-07-08<br>
+  全数値は実在の公開データ（産業財務ベンチマーク・市場サイジング・産業テーマ・産業創造知識・PESTLE/シグナル/CLA）に接地。未来社会の描写は実データを起点とした「起こりうる未来の物語」であり予測ではない。作成基盤：FICE（Foresight × Industry-Creation Engine）。
+</div>
+</footer>
+
+<script>
+function tg(){var h=document.documentElement,t=h.getAttribute('data-theme')=='dark'?'light':'dark';h.setAttribute('data-theme',t);try{localStorage.setItem('fbfp-theme',t)}catch(e){}}
+(function(){try{var s=localStorage.getItem('fbfp-theme');if(s)document.documentElement.setAttribute('data-theme',s)}catch(e){}})();
+</script>
+</body>
+</html>
